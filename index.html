@@ -26,11 +26,11 @@
         (function () {
             var root = document.documentElement, lang = null;
             try { lang = localStorage.getItem('qupal-language'); } catch (e) {}
-            if (lang !== 'en' && lang !== 'es') lang = (navigator.language || '').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+            if (lang !== 'en' && lang !== 'es') lang = 'es';
             root.lang = lang;
             var theme = null;
             try { theme = localStorage.getItem('qupal-theme'); } catch (e) {}
-            if (theme !== 'light' && theme !== 'dark') theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            if (theme !== 'light' && theme !== 'dark') theme = 'light';
             root.setAttribute('data-theme', theme);
             if (lang === 'es') {
                 root.classList.add('i18n-pending');
@@ -312,8 +312,8 @@
         </div>
     </footer>
     <script defer src="assets/js/modules/textures.js?v=2"></script>
-    <script defer src="assets/js/modules/i18n.js?v=4"></script>
-    <script defer src="assets/js/modules/theme.js?v=1"></script>
+    <script defer src="assets/js/modules/i18n.js?v=5"></script>
+    <script defer src="assets/js/modules/theme.js?v=2"></script>
     <script defer src="assets/js/modules/navigation.js?v=6"></script>
     <script defer src="assets/js/modules/reveal.js"></script>
     <script defer src="assets/js/app.js?v=5"></script>

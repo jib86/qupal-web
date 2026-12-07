@@ -1,7 +1,6 @@
 (function initializeThemeModule(namespace) {
 const STORAGE_KEY = 'qupal-theme';
 const THEME_COLORS = { light: '#f1efe9', dark: '#121212' };
-const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
 const readStoredTheme = () => {
   try {
@@ -31,17 +30,13 @@ namespace.initializeTheme = () => {
     metaThemeColor?.setAttribute('content', THEME_COLORS[theme]);
   };
 
-  applyTheme(readStoredTheme() || (systemDark.matches ? 'dark' : 'light'));
+  // Light (day) mode is the default until the visitor picks a theme.
+  applyTheme(readStoredTheme() || 'light');
 
   button?.addEventListener('click', () => {
     const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     storeTheme(next);
     applyTheme(next);
-  });
-
-  // Follow the operating system only until the visitor picks a theme.
-  systemDark.addEventListener?.('change', (event) => {
-    if (!readStoredTheme()) applyTheme(event.matches ? 'dark' : 'light');
   });
 };
 }(window.QuPAL = window.QuPAL || {}));

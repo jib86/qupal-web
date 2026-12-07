@@ -25,7 +25,8 @@ const getInitialLanguage = () => {
     return storedLanguage;
   }
 
-  return (navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en';
+  // Spanish is the default until the visitor picks a language.
+  return 'es';
 };
 
 namespace.initializeLanguage = ({ onChange } = {}) => {
