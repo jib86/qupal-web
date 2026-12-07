@@ -1,0 +1,8 @@
+.claude
+.DS_Store
+.github
+.editorconfig
+.gitignore
+scripts
+LICENSE
+*.md

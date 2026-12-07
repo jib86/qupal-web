@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Local tool settings
+.claude/
+.vscode/
+.idea/
+
+# Vercel CLI
+.vercel/
+
+# Python
+__pycache__/
+
+# Logs and temporary files
+*.log
+*.tmp

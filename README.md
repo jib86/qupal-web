@@ -1,0 +1,59 @@
+# QuPAL — sitio web
+
+Sitio web institucional del **Laboratorio de Programación y Arquitecturas Cuánticas (QuPAL)** de la Universidad CENFOTEC.
+
+Es un sitio estático de una sola página, bilingüe (inglés y español), escrito en HTML, CSS y JavaScript sin frameworks ni paso de compilación.
+
+## Estructura
+
+```
+.
+├── index.html                  Página completa (contenido en inglés y español)
+├── assets/
+│   ├── css/site.css            Estilos
+│   ├── js/app.js               Punto de entrada
+│   ├── js/modules/             i18n, navegación, animaciones de aparición, texturas
+│   └── img/                    Logo, favicon, imagen para redes y fotos del equipo
+├── scripts/check_site.py       Verificaciones automáticas del sitio
+└── .github/                    Integración continua y plantilla de pull requests
+```
+
+## Ver el sitio en local
+
+No requiere instalar nada. Desde la raíz del repositorio:
+
+```sh
+python3 -m http.server 8000
+```
+
+y abrir <http://localhost:8000>.
+
+## Verificaciones
+
+```sh
+python3 scripts/check_site.py
+```
+
+Comprueba que:
+
+- todos los archivos locales referenciados desde `index.html` existen;
+- cada texto con `data-en` tiene su `data-es` (y lo mismo para `data-aria-en` / `data-aria-es`);
+- toda imagen tiene texto alternativo (`alt`);
+- las fotos del equipo son JPG de 240 × 240 px.
+
+Las mismas verificaciones corren en GitHub Actions en cada push y pull request.
+
+## Convenciones de contenido
+
+- **Bilingüe.** Todo texto visible lleva ambos idiomas en atributos: `data-en="…" data-es="…"`. El contenido inicial del elemento va en inglés.
+- **Fotos del equipo.** Recorte cuadrado de 240 × 240 px en JPG, con encuadre de busto (cabeza y parte del pecho), guardadas en `assets/img/team/` con el apellido en minúsculas y sin tildes (por ejemplo `hernandez.jpg`).
+- **Nivel de detalle.** Las líneas de investigación se describen en términos generales. No se publican detalles de documentos internos (materiales específicos, métodos, herramientas planificadas, estado de proyectos ni roles internos).
+- **Rigor científico.** Cualquier figura o texto técnico (por ejemplo el circuito cuántico de la portada) debe usar notación estándar y ser correcto.
+
+## Despliegue
+
+El sitio se publica en [Vercel](https://vercel.com) como sitio estático. Con el repositorio conectado al proyecto de Vercel, cada push a `main` genera una nueva versión de producción y cada pull request una vista previa. `.vercelignore` excluye del despliegue los archivos que solo sirven al repositorio (documentación, scripts y configuración).
+
+## Licencia
+
+Copyright © 2026 QuPAL, Universidad CENFOTEC. Todos los derechos reservados. Ver [LICENSE](LICENSE).
