@@ -9,4 +9,3 @@
 - [ ] `python3 scripts/check_site.py` pasa
 - [ ] No incluye información interna ni detalles de documentos no publicables
 - [ ] El contenido técnico o científico nuevo es correcto
-- [ ] Revisada la vista previa de Vercel

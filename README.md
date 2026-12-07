@@ -50,9 +50,9 @@ Las mismas verificaciones corren en GitHub Actions en cada push y pull request.
 - **Nivel de detalle.** Las líneas de investigación se describen en términos generales. No se publican detalles de documentos internos (materiales específicos, métodos, herramientas planificadas, estado de proyectos ni roles internos).
 - **Rigor científico.** Cualquier figura o texto técnico (por ejemplo el circuito cuántico de la portada) debe usar notación estándar y ser correcto.
 
-## Despliegue
+## Publicación
 
-El sitio se publica en [Vercel](https://vercel.com) como sitio estático. Con el repositorio conectado al proyecto de Vercel, cada push a `main` genera una nueva versión de producción y cada pull request una vista previa. `.vercelignore` excluye del despliegue los archivos que solo sirven al repositorio (documentación, scripts y configuración).
+El sitio es estático: cualquier servicio que sirva archivos puede publicarlo tal cual, sin compilación. Este repositorio guarda el código y su historial; la rama `main` refleja la versión vigente del sitio.
 
 ## Licencia
 

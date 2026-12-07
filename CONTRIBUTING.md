@@ -6,7 +6,6 @@
 2. Hacer los cambios y revisarlos en local (`python3 -m http.server 8000`), en escritorio y en móvil, en inglés y en español.
 3. Ejecutar `python3 scripts/check_site.py`.
 4. Abrir un pull request hacia `main` y completar la lista de la plantilla.
-5. Revisar la vista previa que genera Vercel antes de fusionar.
 
 `main` siempre refleja lo que está publicado: no se hacen cambios directos sobre ella.
 
