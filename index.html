@@ -28,13 +28,17 @@
             try { lang = localStorage.getItem('qupal-language'); } catch (e) {}
             if (lang !== 'en' && lang !== 'es') lang = (navigator.language || '').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
             root.lang = lang;
+            var theme = null;
+            try { theme = localStorage.getItem('qupal-theme'); } catch (e) {}
+            if (theme !== 'light' && theme !== 'dark') theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            root.setAttribute('data-theme', theme);
             if (lang === 'es') {
                 root.classList.add('i18n-pending');
                 setTimeout(function () { root.classList.remove('i18n-pending'); }, 2000);
             }
         }());
     </script>
-    <link rel="stylesheet" href="assets/css/site.css?v=33">
+    <link rel="stylesheet" href="assets/css/site.css?v=34">
 </head>
 
 <body>
@@ -49,6 +53,10 @@
                     <button type="button" data-lang="en" aria-pressed="true">EN</button>
                     <button type="button" data-lang="es" aria-pressed="false">ES</button>
                 </div>
+                <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode" data-aria-en="Dark mode" data-aria-es="Modo oscuro">
+                    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+                </button>
                 <button class="index-toggle" type="button" aria-controls="siteIndex" aria-expanded="false" aria-label="Open navigation" data-aria-en="Open navigation" data-aria-es="Abrir navegación"><i aria-hidden="true"></i></button>
             </div>
         </nav>
@@ -305,9 +313,10 @@
     </footer>
     <script defer src="assets/js/modules/textures.js?v=2"></script>
     <script defer src="assets/js/modules/i18n.js?v=4"></script>
+    <script defer src="assets/js/modules/theme.js?v=1"></script>
     <script defer src="assets/js/modules/navigation.js?v=6"></script>
     <script defer src="assets/js/modules/reveal.js"></script>
-    <script defer src="assets/js/app.js?v=4"></script>
+    <script defer src="assets/js/app.js?v=5"></script>
 </body>
 
 </html>

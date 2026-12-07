@@ -4,9 +4,11 @@ const {
   initializeNavigation,
   initializeReveal,
   initializeTextures,
+  initializeTheme,
 } = namespace;
 
 initializeTextures();
+initializeTheme();
 initializeReveal();
 initializeLanguage();
 initializeNavigation();
