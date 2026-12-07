@@ -2,6 +2,7 @@
 const {
   initializeLanguage,
   initializeNavigation,
+  initializeProfiles,
   initializeReveal,
   initializeTextures,
   initializeTheme,
@@ -12,6 +13,7 @@ initializeTheme();
 initializeReveal();
 initializeLanguage();
 initializeNavigation();
+initializeProfiles();
 
 // SVG (SMIL) animations do not follow CSS, so pause them explicitly for
 // visitors who ask for reduced motion.
