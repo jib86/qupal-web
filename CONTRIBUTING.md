@@ -26,7 +26,7 @@ Copiar un bloque existente de la sección de publicaciones en `index.html`, actu
 
 1. Recortar la foto en cuadrado con encuadre de busto y exportarla a 240 × 240 px en JPG.
 2. Guardarla en `assets/img/team/apellido.jpg`.
-3. Copiar una tarjeta existente en la sección de equipo y actualizar nombre, rol (`data-en` / `data-es`) y correo.
+3. Copiar una tarjeta existente en la sección de equipo y actualizar nombre, rol (`data-en` / `data-es`), correo (`data-email`) y el contenido de su ventana de perfil (`member-profile`).
 
 ## Contenido
 
