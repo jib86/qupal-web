@@ -4,7 +4,7 @@ Sitio web institucional del **Laboratorio de Programación y Arquitecturas Cuán
 
 Es un sitio estático de una sola página, bilingüe (español e inglés) y con modo claro y oscuro, escrito en HTML, CSS y JavaScript sin frameworks ni paso de compilación.
 
-Sitio publicado: <https://jib86.github.io/qupal-web/>
+Sitio publicado: <https://qupal.ucenfotec.ac.cr/>
 
 ## Estructura
 
@@ -57,7 +57,7 @@ Las mismas verificaciones corren en GitHub Actions en cada push y pull request.
 
 ## Publicación
 
-El sitio se publica con GitHub Pages desde la rama `main` (carpeta raíz). Cada push a `main` actualiza <https://jib86.github.io/qupal-web/> en uno o dos minutos. Al cambiar un CSS o JS, subir su número de versión (`?v=`) en `index.html` para que los navegadores no usen la copia anterior.
+El sitio se publica con GitHub Pages desde la rama `main` (carpeta raíz). Cada push a `main` actualiza <https://qupal.ucenfotec.ac.cr/> en uno o dos minutos. Al cambiar un CSS o JS, subir su número de versión (`?v=`) en `index.html` para que los navegadores no usen la copia anterior.
 
 ## Licencia
 
