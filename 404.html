@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title data-en="Page not found · QuPAL" data-es="Página no encontrada · QuPAL">Página no encontrada · QuPAL</title>
+    <meta name="theme-color" content="#f1efe9">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png?v=6">
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg?v=6">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=6">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            var root = document.documentElement, theme = null;
+            try { theme = localStorage.getItem('qupal-theme'); } catch (e) {}
+            root.setAttribute('data-theme', theme === 'dark' ? 'dark' : 'light');
+        }());
+    </script>
+    <link rel="stylesheet" href="/assets/css/site.css?v=52">
+    <style>
+        body{min-height:100vh;display:flex;flex-direction:column}
+        .notfound{flex:1;display:flex;flex-direction:column;justify-content:center;width:min(40rem,100%);margin:0 auto;padding:3rem var(--pad)}
+        .notfound .brand-group{margin-bottom:4rem}
+        .notfound .notfound-code{margin:0;max-width:none;font:500 clamp(4.5rem,14vw,7.5rem)/1 var(--serif);color:var(--blue-deep);letter-spacing:-.02em}
+        .notfound h1{margin:1rem 0 0;font-size:clamp(1.6rem,4vw,2.2rem)}
+        .notfound p{margin:1rem 0 0;color:var(--ink-soft);max-width:34rem}
+        .notfound-home{align-self:flex-start;margin-top:2rem;padding:.75rem 1.25rem;border-radius:2rem;background:var(--blue-deep);color:#fff;font:600 .85rem var(--sans);text-decoration:none;transition:background-color .2s}
+        .notfound-home:hover,.notfound-home:focus-visible{background:var(--blue)}
+        html[data-theme="dark"] .notfound-home{color:#121212}
+        .notfound-band{height:.5rem;background:#00479b}
+        @media(max-width:680px){.notfound .header-affiliation,.notfound .brand-divider{display:flex}}
+    </style>
+</head>
+
+<body>
+    <main class="notfound">
+        <div class="brand-group">
+            <a class="header-affiliation" href="https://www.ucenfotec.ac.cr/" target="_blank" rel="noopener"><img class="logo-light" src="/assets/img/ucenfotec/logo-ucenfotec.png?v=1" alt="Universidad CENFOTEC" width="480" height="212"><img class="logo-dark" src="/assets/img/ucenfotec/logo-ucenfotec-blanco.png?v=1" alt="Universidad CENFOTEC" width="480" height="215"></a>
+            <span class="brand-divider" aria-hidden="true"><i></i></span>
+            <a class="lab-brand" href="/" aria-label="QuPAL — inicio" data-aria-en="QuPAL — home" data-aria-es="QuPAL — inicio"><img class="brand-mark" src="/assets/img/qupal-mark.svg?v=2" alt="" width="38" height="32"><span>QuPAL</span></a>
+        </div>
+        <p class="notfound-code" aria-hidden="true">404</p>
+        <h1 data-en="This page does not exist" data-es="Esta página no existe">Esta página no existe</h1>
+        <p data-en="The link may be mistyped, or the page may have moved. Everything about the lab is on the home page." data-es="Puede que el enlace esté mal escrito o que la página se haya movido. Todo sobre el laboratorio está en la página de inicio.">Puede que el enlace esté mal escrito o que la página se haya movido. Todo sobre el laboratorio está en la página de inicio.</p>
+        <a class="notfound-home" href="/" data-en="Back to home" data-es="Volver al inicio">Volver al inicio</a>
+    </main>
+    <div class="notfound-band" aria-hidden="true"></div>
+    <script>
+        (function () {
+            var lang = null;
+            try { lang = localStorage.getItem('qupal-language'); } catch (e) {}
+            if (lang !== 'en') return;
+            document.documentElement.lang = 'en';
+            document.querySelectorAll('[data-en]').forEach(function (el) { el.innerHTML = el.getAttribute('data-en'); });
+            document.querySelectorAll('[data-aria-en]').forEach(function (el) { el.setAttribute('aria-label', el.getAttribute('data-aria-en')); });
+        }());
+    </script>
+</body>
+
+</html>

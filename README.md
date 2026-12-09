@@ -11,6 +11,7 @@ Sitio publicado: <https://qupal.ucenfotec.ac.cr/>
 ```
 .
 ├── index.html                  Página completa (contenido en inglés y español)
+├── 404.html                    Página de error para direcciones que no existen
 ├── assets/
 │   ├── css/site.css            Estilos
 │   ├── js/app.js               Punto de entrada
