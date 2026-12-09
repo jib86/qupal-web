@@ -205,8 +205,8 @@ footer{background:#00479b;color:#fff;padding:2.25rem var(--pad)}
 }
 @media(min-width:1000px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,33.75rem);column-gap:clamp(2.5rem,5vw,5rem);align-items:center;padding-block:clamp(3.5rem,9vh,6rem) clamp(2.5rem,6vh,4rem)}.hero>.hero-copy{grid-column:1}.hero>.original-circuit{grid-column:2!important;margin:0;max-width:none}}
 @media(min-width:681px){html{font-size:97%}}
-/* Encabezado en escritorio: un 3 % más grande */
-@media(min-width:681px){.brand-group{gap:1.8025rem}.header-affiliation img{height:2.1888rem}.brand-divider{--divider-h:2.3175rem}.lab-header .brand-mark{height:2.06rem}.lab-header .lab-brand{font-size:1.3184rem}.header-links{font-size:.8034rem}.language-switch button{padding:.3219rem .5794rem;font-size:.6798rem}.theme-toggle{width:2.1888rem;height:2.1888rem}.theme-toggle svg{width:1.03rem;height:1.03rem}}
+/* Encabezado en escritorio: 72 px de alto, logo de CENFOTEC de 38 px, menú de 14 px y EN/ES de 11,5 px (raíz de 15,52 px) */
+@media(min-width:681px){html{scroll-padding-top:5.15rem}.lab-header{height:4.6392rem}.lab-nav{height:4.5767rem}.brand-group{gap:1.8025rem}.header-affiliation img{height:2.4485rem}.brand-divider{--divider-h:2.5773rem}.lab-header .brand-mark{height:2.06rem}.lab-header .lab-brand{font-size:1.3184rem}.header-links{font-size:.9021rem}.language-switch button{padding:.3219rem .5794rem;font-size:.741rem}.theme-toggle{width:2.1888rem;height:2.1888rem}.theme-toggle svg{width:1.03rem;height:1.03rem}}
 
 /* Research illustrations: stronger strokes, soft glow, quieter grid, more room */
 .entry-visual{background:linear-gradient(rgba(23,23,23,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(23,23,23,.028) 1px,transparent 1px);background-size:1.5rem 1.5rem;background-color:var(--paper-bright)}
