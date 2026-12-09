@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qupal.ucenfotec.ac.cr/sitemap.xml
